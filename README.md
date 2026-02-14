@@ -1,1 +1,8 @@
 # expense-tracker
+
+TECH STACK
+HTML
+CSS
+JS
+MONGODB
+REACT
